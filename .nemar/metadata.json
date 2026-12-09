@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and hedonic responses to sonic-seasoning soundscapes",
+  "description": "This dataset contains consumer-grade EEG recordings (EMOTIV EPOC X, 14 channels) and hedonic liking ratings from 30 sessions in which participants listened to sonic-seasoning soundscapes. Each session includes eyes-open and eyes-closed baselines followed by ~17 s exposures to jungle and deconstruct soundscapes, presented in a fixed order. The release also includes manufacturer contact and EEG quality signals, baseline-state survey items, stimulus audio, and an EEGLAB-ready processed derivative.",
+  "methods_description": "EEG was recorded with an EMOTIV EPOC X (14 EEG channels, 128 Hz, hardware bandpass only). Each participant completed four conditions in a fixed order: eyes-open baseline, eyes-closed baseline, jungle soundscape, and deconstruct soundscape (~17 s each). Liking ratings and baseline-state survey items were collected. Contact and EEG quality signals were logged continuously.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,43 +11,6 @@
     "Felipe Reinoso-Carvalho": {},
     "Brayan Rodríguez": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008867.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008867",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008867",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "53.37 MB (94 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".m",
-    ".set",
-    ".tsv",
-    ".txt",
-    ".wav",
-    ".yml"
-  ],
-  "description": "This dataset contains consumer-grade EEG recordings (Emotiv EPOC X, 14 channels) and hedonic liking ratings from 30 sessions in which participants listened to two sonic-seasoning soundscapes, jungle and deconstruct. Each session includes eyes-open and eyes-closed baselines followed by roughly 17 s exposures to each soundscape, with baseline-state survey items and liking ratings in participants.tsv. Per-channel contact and EEG quality signals, stimulus audio, and a processed EEGLAB-ready derivative of the two soundscape conditions are also provided.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC X (14 channels, 128 Hz) with hardware bandpass only and no additional software filtering. All participants completed four conditions in a fixed order: eyes-open, eyes-closed, jungle, deconstruct. Soundscape exposures lasted about 17 s. The recorded signals include manufacturer-logged contact quality and EEG quality channels.",
   "keywords": [
     {
       "term": "EEG"
@@ -54,13 +19,13 @@
       "term": "sonic seasoning"
     },
     {
-      "term": "soundscape"
+      "term": "soundscapes"
     },
     {
       "term": "hedonic response"
     },
     {
-      "term": "liking ratings"
+      "term": "liking"
     },
     {
       "term": "consumer-grade EEG"
@@ -71,5 +36,40 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
-  "source_hash": "00c064b772f8198ab3ec8bfc3db9a18b9a0e49a9eb6dbeddc2ff17927ed38bb2"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/on008867",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008867",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008867.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "53.37 MB (94 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv",
+    ".wav",
+    ".yml"
+  ],
+  "source_hash": "b9ada9831e7b835d6315362108999fddc284add1293d18fbeefe62a8ca868bc2"
 }
